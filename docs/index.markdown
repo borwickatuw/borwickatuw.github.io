@@ -5,6 +5,7 @@
 layout: default
 ---
 
+**This site is no longer maintained.** See [Leaving the University of Washington]({% post_url 2026-12-21-goodbye %}) for details.
 
 # Posts
 
