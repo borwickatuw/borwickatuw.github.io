@@ -19,9 +19,9 @@
 # in the templates via {{ site.myvariable }}.
 
 title: John B at UW
-email: borwick@uw.edu
 description: >- # this means to ignore newlines until "baseurl:"
   Technical content relevant to the University of Washington.
+  No longer maintained as of December 2026.
 domain: borwickatuw.github.io
 baseurl: ""
 url: "https://borwickatuw.github.io"
